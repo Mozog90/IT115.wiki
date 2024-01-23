@@ -1,5 +1,5 @@
 Welcome to the IT115 wiki!
 
-[Link to Page 1](./<Page1>)
+[https://github.com/Mozog90/IT115/wiki/Page1](./<Page1>)
 [Link to Page 2](./<Page2>)
 
