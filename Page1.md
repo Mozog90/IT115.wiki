@@ -1,1 +1,1 @@
-This is page one of my Wiki!!!!!!!!!!!!!!!!!
+This is page one of my wiki!
